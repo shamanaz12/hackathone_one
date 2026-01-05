@@ -1,4 +1,5 @@
 # Python
+
 __pycache__/
 *.py[cod]
 *$py.class
@@ -65,3 +66,4 @@ backend/.pytest_cache/
 backend/.coverage
 backend/htmlcov/
 backend/cov/
+node_modules
