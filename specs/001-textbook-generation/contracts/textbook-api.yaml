@@ -1,0 +1,111 @@
+# Textbook API Contracts
+
+## Chapter Content API
+
+### Get Chapter Content
+- **Endpoint**: `GET /api/chapters/{chapterId}`
+- **Description**: Retrieves the content of a specific textbook chapter
+- **Path Parameters**:
+  - `chapterId` (string): The unique identifier of the chapter
+- **Query Parameters**:
+  - `format` (string, optional): Format of the content (default: "markdown", options: "markdown", "html", "json")
+- **Response**:
+  - `200 OK`: Chapter content successfully retrieved
+    ```json
+    {
+      "id": "chapter1-intro-physical-ai",
+      "title": "Introduction to Physical AI",
+      "content": "# Introduction to Physical AI\n\nPhysical AI is the intersection of...",
+      "sections": [
+        {
+          "id": "section1",
+          "title": "What is Physical AI?",
+          "type": "text"
+        }
+      ],
+      "learningObjectives": [
+        "Understand the basics of Physical AI",
+        "Identify key components"
+      ]
+    }
+    ```
+  - `404 Not Found`: Chapter does not exist
+
+### Search Chapters
+- **Endpoint**: `GET /api/chapters/search`
+- **Description**: Search for chapters based on keywords
+- **Query Parameters**:
+  - `q` (string): Search query
+  - `limit` (integer, optional): Maximum number of results (default: 10)
+- **Response**:
+  - `200 OK`: Search results
+    ```json
+    {
+      "results": [
+        {
+          "id": "chapter1-intro-physical-ai",
+          "title": "Introduction to Physical AI",
+          "preview": "Physical AI is the intersection of...",
+          "relevance": 0.95
+        }
+      ],
+      "total": 1
+    }
+    ```
+
+## Navigation API
+
+### Get Navigation Structure
+- **Endpoint**: `GET /api/navigation`
+- **Description**: Retrieves the complete navigation structure for the textbook
+- **Response**:
+  - `200 OK`: Navigation structure
+    ```json
+    {
+      "items": [
+        {
+          "id": "chapter1",
+          "title": "Introduction to Physical AI",
+          "path": "/chapter1",
+          "children": [
+            {
+              "id": "section1",
+              "title": "What is Physical AI?",
+              "path": "/chapter1#what-is-physical-ai"
+            }
+          ],
+          "previous": null,
+          "next": {
+            "id": "chapter2",
+            "title": "Basics of Humanoid Robotics",
+            "path": "/chapter2"
+          }
+        }
+      ]
+    }
+    ```
+
+## Interactive Elements API
+
+### Execute Code Sample
+- **Endpoint**: `POST /api/interactive/code-execute`
+- **Description**: Executes a code sample in a safe environment
+- **Request Body**:
+  ```json
+  {
+    "language": "python",
+    "code": "print('Hello, Physical AI!')",
+    "timeout": 5000
+  }
+  ```
+- **Response**:
+  - `200 OK`: Execution result
+    ```json
+    {
+      "output": "Hello, Physical AI!\n",
+      "status": "success",
+      "executionTime": 120
+    }
+    ```
+  - `400 Bad Request`: Invalid request
+  - `408 Request Timeout`: Execution timed out

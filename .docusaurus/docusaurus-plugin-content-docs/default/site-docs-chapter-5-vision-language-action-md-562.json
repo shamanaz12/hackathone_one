@@ -1,0 +1,28 @@
+{
+  "id": "chapter5/vision-language-action",
+  "title": "Vision-Language-Action Systems",
+  "description": "<LearningObjectives",
+  "source": "@site/docs/chapter5/vision-language-action.md",
+  "sourceDirName": "chapter5",
+  "slug": "/chapter5/vision-language-action",
+  "permalink": "/docs/chapter5/vision-language-action",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-organization/physical-ai-textbook/edit/main/docs/chapter5/vision-language-action.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5,
+    "title": "Vision-Language-Action Systems"
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Chapter 5: Vision-Language-Action Systems",
+    "permalink": "/docs/chapter5/"
+  },
+  "next": {
+    "title": "Chapter 6: Capstone: Simple AI-Robot Pipeline",
+    "permalink": "/docs/chapter6/"
+  }
+}

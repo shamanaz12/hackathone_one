@@ -1,0 +1,28 @@
+{
+  "id": "chapter2/humanoid-robotics",
+  "title": "Basics of Humanoid Robotics",
+  "description": "<LearningObjectives",
+  "source": "@site/docs/chapter2/humanoid-robotics.md",
+  "sourceDirName": "chapter2",
+  "slug": "/chapter2/humanoid-robotics",
+  "permalink": "/docs/chapter2/humanoid-robotics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-organization/physical-ai-textbook/edit/main/docs/chapter2/humanoid-robotics.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Basics of Humanoid Robotics"
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Chapter 2: Basics of Humanoid Robotics",
+    "permalink": "/docs/chapter2/"
+  },
+  "next": {
+    "title": "Chapter 3 - ROS 2 Fundamentals",
+    "permalink": "/docs/chapter3/"
+  }
+}

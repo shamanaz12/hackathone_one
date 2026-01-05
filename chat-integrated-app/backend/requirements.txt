@@ -1,0 +1,2 @@
+echo fastapi==0.115.0 > requirements.txt
+echo uvicorn[standard]==0.30.6 >> requirements.txt

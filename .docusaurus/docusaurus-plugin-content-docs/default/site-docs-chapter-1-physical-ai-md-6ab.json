@@ -1,0 +1,28 @@
+{
+  "id": "chapter1/physical-ai",
+  "title": "Introduction to Physical AI",
+  "description": "<LearningObjectives",
+  "source": "@site/docs/chapter1/physical-ai.md",
+  "sourceDirName": "chapter1",
+  "slug": "/chapter1/physical-ai",
+  "permalink": "/docs/chapter1/physical-ai",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-organization/physical-ai-textbook/edit/main/docs/chapter1/physical-ai.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Introduction to Physical AI"
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Chapter 1: Introduction to Physical AI",
+    "permalink": "/docs/chapter1/"
+  },
+  "next": {
+    "title": "Chapter 2: Basics of Humanoid Robotics",
+    "permalink": "/docs/chapter2/"
+  }
+}

@@ -1,0 +1,58 @@
+.codeRunner {
+  margin: 1.5rem 0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.codeHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2d3748;
+  color: white;
+  padding: 0.5rem 1rem;
+}
+
+.language {
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+.controls {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.runButton, .resetButton {
+  font-size: 0.75rem !important;
+  padding: 0.25rem 0.5rem !important;
+}
+
+.codeBlock {
+  margin: 0;
+  padding: 1rem;
+  background-color: #f6f8fa;
+  overflow-x: auto;
+}
+
+.output {
+  background-color: #f8f9fa;
+  border-top: 1px solid #e9ecef;
+  padding: 1rem;
+}
+
+.output h4 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.output pre {
+  margin: 0;
+  padding: 0.5rem;
+  background-color: #fff;
+  border: 1px solid #e9ecef;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}

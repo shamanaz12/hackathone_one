@@ -1,0 +1,36 @@
+.diagram {
+  margin: 1.5rem 0;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.header h3 {
+  margin: 0;
+}
+
+.descriptionButton {
+  font-size: 0.8rem !important;
+  padding: 0.25rem 0.5rem !important;
+}
+
+.description {
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+  border-left: 3px solid var(--ifm-color-primary);
+}
+
+.svgContainer {
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  overflow: auto;
+  background-color: white;
+}

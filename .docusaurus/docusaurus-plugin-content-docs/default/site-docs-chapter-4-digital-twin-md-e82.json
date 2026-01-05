@@ -1,0 +1,28 @@
+{
+  "id": "chapter4/digital-twin",
+  "title": "Digital Twin Simulation (Gazebo + Isaac)",
+  "description": "<LearningObjectives",
+  "source": "@site/docs/chapter4/digital-twin.md",
+  "sourceDirName": "chapter4",
+  "slug": "/chapter4/digital-twin",
+  "permalink": "/docs/chapter4/digital-twin",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-organization/physical-ai-textbook/edit/main/docs/chapter4/digital-twin.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Digital Twin Simulation (Gazebo + Isaac)"
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Chapter 4: Digital Twin Simulation (Gazebo + Isaac)",
+    "permalink": "/docs/chapter4/"
+  },
+  "next": {
+    "title": "Chapter 5: Vision-Language-Action Systems",
+    "permalink": "/docs/chapter5/"
+  }
+}

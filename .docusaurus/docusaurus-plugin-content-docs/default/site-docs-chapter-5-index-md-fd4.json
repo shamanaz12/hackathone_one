@@ -1,0 +1,24 @@
+{
+  "id": "chapter5/index",
+  "title": "Chapter 5: Vision-Language-Action Systems",
+  "description": "This chapter covers Vision-Language-Action (VLA) systems, which integrate visual perception, natural language understanding, and physical action to create more intuitive and capable robotic systems.",
+  "source": "@site/docs/chapter5/index.md",
+  "sourceDirName": "chapter5",
+  "slug": "/chapter5/",
+  "permalink": "/docs/chapter5/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-organization/physical-ai-textbook/edit/main/docs/chapter5/index.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Digital Twin Simulation (Gazebo + Isaac)",
+    "permalink": "/docs/chapter4/digital-twin"
+  },
+  "next": {
+    "title": "Vision-Language-Action Systems",
+    "permalink": "/docs/chapter5/vision-language-action"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "chapter1/index",
+  "title": "Chapter 1: Introduction to Physical AI",
+  "description": "This chapter introduces the fundamental concepts of Physical AI - the intersection of artificial intelligence and physical systems. Physical AI encompasses the development of intelligent systems that interact with the physical world, combining perception, reasoning, and action in real-world environments.",
+  "source": "@site/docs/chapter1/index.md",
+  "sourceDirName": "chapter1",
+  "slug": "/chapter1/",
+  "permalink": "/docs/chapter1/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-organization/physical-ai-textbook/edit/main/docs/chapter1/index.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Introduction",
+    "permalink": "/docs/intro"
+  },
+  "next": {
+    "title": "Introduction to Physical AI",
+    "permalink": "/docs/chapter1/physical-ai"
+  }
+}

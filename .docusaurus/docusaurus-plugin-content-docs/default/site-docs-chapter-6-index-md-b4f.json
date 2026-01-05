@@ -1,0 +1,24 @@
+{
+  "id": "chapter6/index",
+  "title": "Chapter 6: Capstone: Simple AI-Robot Pipeline",
+  "description": "This capstone chapter integrates concepts from all previous chapters to create a complete AI-robot pipeline. You'll implement a system that combines perception, reasoning, and action to solve a practical robotics problem.",
+  "source": "@site/docs/chapter6/index.md",
+  "sourceDirName": "chapter6",
+  "slug": "/chapter6/",
+  "permalink": "/docs/chapter6/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-organization/physical-ai-textbook/edit/main/docs/chapter6/index.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Vision-Language-Action Systems",
+    "permalink": "/docs/chapter5/vision-language-action"
+  },
+  "next": {
+    "title": "Capstone: Simple AI-Robot Pipeline",
+    "permalink": "/docs/chapter6/capstone"
+  }
+}

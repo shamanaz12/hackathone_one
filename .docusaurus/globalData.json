@@ -1,0 +1,98 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "chapter1/index",
+              "path": "/docs/chapter1/",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "chapter1/physical-ai",
+              "path": "/docs/chapter1/physical-ai",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "chapter2/humanoid-robotics",
+              "path": "/docs/chapter2/humanoid-robotics",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "chapter2/index",
+              "path": "/docs/chapter2/",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "chapter3/index",
+              "path": "/docs/chapter3/",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "chapter3/ros2-fundamentals",
+              "path": "/docs/chapter3/ros2-fundamentals",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "chapter4/digital-twin",
+              "path": "/docs/chapter4/digital-twin",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "chapter4/index",
+              "path": "/docs/chapter4/",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "chapter5/index",
+              "path": "/docs/chapter5/",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "chapter5/vision-language-action",
+              "path": "/docs/chapter5/vision-language-action",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "chapter6/capstone",
+              "path": "/docs/chapter6/capstone",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "chapter6/index",
+              "path": "/docs/chapter6/",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "intro",
+              "path": "/docs/intro",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "/intro",
+              "path": "/docs/intro",
+              "sidebar": "textbookSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "textbookSidebar": {
+              "link": {
+                "path": "/docs/intro",
+                "label": "Introduction"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

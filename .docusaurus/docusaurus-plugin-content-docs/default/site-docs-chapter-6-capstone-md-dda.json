@@ -1,0 +1,24 @@
+{
+  "id": "chapter6/capstone",
+  "title": "Capstone: Simple AI-Robot Pipeline",
+  "description": "<LearningObjectives",
+  "source": "@site/docs/chapter6/capstone.md",
+  "sourceDirName": "chapter6",
+  "slug": "/chapter6/capstone",
+  "permalink": "/docs/chapter6/capstone",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-organization/physical-ai-textbook/edit/main/docs/chapter6/capstone.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 6,
+  "frontMatter": {
+    "sidebar_position": 6,
+    "title": "Capstone: Simple AI-Robot Pipeline"
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Chapter 6: Capstone: Simple AI-Robot Pipeline",
+    "permalink": "/docs/chapter6/"
+  }
+}

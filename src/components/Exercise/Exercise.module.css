@@ -1,0 +1,58 @@
+.exercise {
+  margin: 1.5rem 0;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.options {
+  margin: 1rem 0;
+}
+
+.option {
+  margin: 0.5rem 0;
+}
+
+.option input[type="radio"] {
+  margin-right: 0.5rem;
+}
+
+.optionText {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  background-color: #f9f9f9;
+}
+
+.controls {
+  margin: 1rem 0;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.submitButton, .resetButton {
+  margin-right: 0.5rem;
+}
+
+.feedback {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 4px;
+}
+
+.correct {
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+  color: #155724;
+}
+
+.incorrect {
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  color: #721c24;
+}
+
+.explanation {
+  margin-top: 0.5rem;
+  font-style: italic;
+}

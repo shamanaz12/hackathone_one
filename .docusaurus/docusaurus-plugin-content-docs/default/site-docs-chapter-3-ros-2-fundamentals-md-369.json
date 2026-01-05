@@ -1,0 +1,28 @@
+{
+  "id": "chapter3/ros2-fundamentals",
+  "title": "Chapter 3 - ROS 2 Fundamentals",
+  "description": "Robot Operating System 2 (ROS 2) - flexible framework for robot software.",
+  "source": "@site/docs/chapter3/ros2-fundamentals.md",
+  "sourceDirName": "chapter3",
+  "slug": "/chapter3/ros2-fundamentals",
+  "permalink": "/docs/chapter3/ros2-fundamentals",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-organization/physical-ai-textbook/edit/main/docs/chapter3/ros2-fundamentals.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "title": "Chapter 3 - ROS 2 Fundamentals",
+    "sidebar_position": 4
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Chapter 3 - ROS 2 Fundamentals",
+    "permalink": "/docs/chapter3/"
+  },
+  "next": {
+    "title": "Chapter 4: Digital Twin Simulation (Gazebo + Isaac)",
+    "permalink": "/docs/chapter4/"
+  }
+}

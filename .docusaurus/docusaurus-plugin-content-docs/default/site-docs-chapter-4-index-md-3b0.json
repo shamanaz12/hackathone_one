@@ -1,0 +1,24 @@
+{
+  "id": "chapter4/index",
+  "title": "Chapter 4: Digital Twin Simulation (Gazebo + Isaac)",
+  "description": "This chapter explores digital twin simulation using Gazebo and Isaac simulation environments. Digital twins are virtual replicas of physical systems that enable testing, validation, and optimization of robotic systems in a safe, virtual environment.",
+  "source": "@site/docs/chapter4/index.md",
+  "sourceDirName": "chapter4",
+  "slug": "/chapter4/",
+  "permalink": "/docs/chapter4/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-organization/physical-ai-textbook/edit/main/docs/chapter4/index.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Chapter 3 - ROS 2 Fundamentals",
+    "permalink": "/docs/chapter3/ros2-fundamentals"
+  },
+  "next": {
+    "title": "Digital Twin Simulation (Gazebo + Isaac)",
+    "permalink": "/docs/chapter4/digital-twin"
+  }
+}

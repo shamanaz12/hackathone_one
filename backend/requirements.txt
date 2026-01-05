@@ -1,0 +1,10 @@
+fastapi[standard]
+qdrant-client
+python-dotenv
+pydantic
+pydantic-settings
+uvicorn
+python-jose[cryptography]
+passlib[bcrypt]
+google-genai
+pypdf

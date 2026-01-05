@@ -1,0 +1,32 @@
+.navigation {
+  margin: 2rem 0;
+  padding: 1.5rem 0;
+  border-top: 1px solid #eaecef;
+  border-bottom: 1px solid #eaecef;
+}
+
+.navLink {
+  border: 1px solid #eaecef;
+  border-radius: 8px;
+  padding: 1rem;
+  transition: all 0.2s ease;
+}
+
+.navLink:hover {
+  border-color: var(--ifm-color-primary);
+  text-decoration: none;
+}
+
+.previousLink {
+  text-align: left;
+}
+
+.nextLink {
+  text-align: right;
+}
+
+@media (max-width: 576px) {
+  .previousLink, .nextLink {
+    text-align: center;
+  }
+}
